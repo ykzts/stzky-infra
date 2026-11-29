@@ -78,7 +78,7 @@ services:
 
   firecrawl-rabbitmq:
     container_name: firecrawl-rabbitmq
-    image: rabbitmq:4.4.0-management-alpine@sha256:5a0b568efe25b2f0f3bf22a63151aa78a74daea6bf821432010f776bc3050978
+    image: rabbitmq:4.4.1-management-alpine@sha256:ad4bab5e9f3a2651ef2e0533721e5a52864e884e27986c4e02967ebd7e96f387
     init: true
     restart: always
     healthcheck:
