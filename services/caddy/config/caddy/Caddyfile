@@ -67,7 +67,7 @@ stzky.com, *.stzky.com {
 	handle @base {
 		encode zstd gzip
 
-		@backend_routes path /api/* /ws/* /mcp/* /assistant/*
+		@backend_routes path /api/* /ws/* /mcp /mcp/* /oauth/* /.well-known/oauth-authorization-server* /.well-known/oauth-protected-resource* /.well-known/openai-apps-challenge /assistant/*
 		handle @backend_routes {
 			reverse_proxy baserow_backend:8000
 		}
