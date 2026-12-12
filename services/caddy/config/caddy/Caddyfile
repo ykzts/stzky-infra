@@ -148,9 +148,9 @@ epub.publira.dev {
 
 	encode zstd gzip
 	reverse_proxy epub-web:8080 {
-		transport http {
-			versions h2c 2
-		}
+		# transport http {
+		# 	versions h2c 2
+		# }
 	}
 }
 
