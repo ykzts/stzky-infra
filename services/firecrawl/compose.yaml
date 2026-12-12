@@ -95,7 +95,7 @@ services:
   firecrawl-postgres:
     command: ['postgres', '-c', 'cron.database_name=firecrawl']
     container_name: firecrawl-postgres
-    image: ghcr.io/firecrawl/nuq-postgres:latest@sha256:5a0be88215431b8dd57ae5d701ee191521cd1ac8e882a65558ae95c4587c57cb
+    image: ghcr.io/firecrawl/nuq-postgres:latest@sha256:49ec6829172d8ec2c63140815d04a56a7e75fe87637d72375221845c03c07ddb
     environment:
       POSTGRES_USER: ${FIRECRAWL_POSTGRES_USER:-firecrawl}
       POSTGRES_PASSWORD: ${FIRECRAWL_POSTGRES_PASSWORD:-firecrawl_password}
