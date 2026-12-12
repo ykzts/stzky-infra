@@ -26,7 +26,7 @@ services:
   mcp-firecrawl:
     container_name: mcp-firecrawl
     entrypoint: ['/docker-mcp/misc/docker-mcp-bridge', 'node', 'dist/index.js']
-    image: mcp/firecrawl:latest@sha256:28e677a10704596526b1fbeb8105d1930cc7500648433216ce6937e03b20516c
+    image: mcp/firecrawl:latest@sha256:3b22a74af1986ba36dd3480359c78b8813cd561bcfe0930fe1f759dcf813014f
     environment:
       FIRECRAWL_API_URL: ${FIRECRAWL_API_URL:-http://firecrawl:3002}
       FIRECRAWL_API_KEY: ${FIRECRAWL_API_KEY:-}
