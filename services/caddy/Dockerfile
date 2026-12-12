@@ -1,4 +1,4 @@
-FROM caddy:2.11.9-builder@sha256:cda07fe9d82728c7ac44d844306d435e98131423dc7b114f05a8a8ecfff94707 AS builder
+FROM caddy:2.11.9-builder@sha256:8e55b867a920d1aa86d7889e73a4e06740443d6d8d7c85580f648af860c6169c AS builder
 
 RUN xcaddy build \
     --with github.com/caddy-dns/cloudflare
