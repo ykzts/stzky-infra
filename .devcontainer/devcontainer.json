@@ -15,14 +15,14 @@
     }
   },
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:3.1.0": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4.1.4": {
       "moby": false,
       "version": "latest"
     },
-    "ghcr.io/devcontainers/features/github-cli:1.1.0": {
+    "ghcr.io/devcontainers/features/github-cli:1": {
       "version": "latest"
     },
-    "ghcr.io/devcontainers/features/terraform:1.5.0": {
+    "ghcr.io/devcontainers/features/terraform:1.5.1": {
       "version": "latest"
     }
   },
