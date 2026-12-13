@@ -30,6 +30,12 @@ cp .env.example .env
 - ホストポートの直接公開なし
 - Caddyから `immich-server:2283` にリバースプロキシ
 
+## メトリクス
+
+`IMMICH_TELEMETRY_INCLUDE=all` により、`immich-server:8081` (API) と `immich-server:8082` (microservices) でPrometheus形式のメトリクスを公開し、GrafanaスタックのAlloyが収集します。
+
+`IMMICH_HOST=0.0.0.0` は、同梱の `@opentelemetry/exporter-prometheus` が既定値 `::` から `http://:::8081/` という不正なURLを組み立て、すべてのリクエストに400を返す問題の回避策です。このためAPIもIPv4のみで待ち受けます。上流でIPv6アドレスが括弧付きで扱われるようになったら削除してください。
+
 ## ファイル
 
 - Compose定義: `compose.yaml`
