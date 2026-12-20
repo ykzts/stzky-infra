@@ -35,7 +35,7 @@ services:
       - redis
     environment:
       !!merge <<: *backend-variables
-    image: baserow/backend:3.0.1@sha256:efa1985f458244146c89367b7645e5025ddac38c85ac7e6e889545b69e8ac65e
+    image: baserow/backend:3.0.2@sha256:428d3949d3a0d1443e0a3ecf8729ef5fa0984fc3b2dd8808b8a0c484b21b2bfd
     networks:
       - local
       - stzky-ingress
@@ -49,7 +49,7 @@ services:
       BASEROW_PUBLIC_URL: https://base.stzky.com
       PRIVATE_BACKEND_URL: http://backend:8000
       PUBLIC_BACKEND_URL: https://base.stzky.com
-    image: baserow/web-frontend:3.0.1@sha256:d5e2e84aff4a1ff9d30995879650f9f993389aa6ce54f1d033be793f3ee034b4
+    image: baserow/web-frontend:3.0.2@sha256:edca4c827b804adb02cfbae4491d43b85aa7abd74ce7968c86d36b161254935f
     networks:
       - local
       - stzky-ingress
@@ -65,7 +65,7 @@ services:
       !!merge <<: *backend-variables
     healthcheck:
       test: ['CMD', '/baserow/backend/docker/docker-entrypoint.sh', 'celery-worker-healthcheck']
-    image: baserow/backend:3.0.1@sha256:efa1985f458244146c89367b7645e5025ddac38c85ac7e6e889545b69e8ac65e
+    image: baserow/backend:3.0.2@sha256:428d3949d3a0d1443e0a3ecf8729ef5fa0984fc3b2dd8808b8a0c484b21b2bfd
     networks:
       - local
     restart: always
@@ -80,7 +80,7 @@ services:
       !!merge <<: *backend-variables
     healthcheck:
       test: ['CMD', '/baserow/backend/docker/docker-entrypoint.sh', 'celery-exportworker-healthcheck']
-    image: baserow/backend:3.0.1@sha256:efa1985f458244146c89367b7645e5025ddac38c85ac7e6e889545b69e8ac65e
+    image: baserow/backend:3.0.2@sha256:428d3949d3a0d1443e0a3ecf8729ef5fa0984fc3b2dd8808b8a0c484b21b2bfd
     networks:
       - local
     restart: always
@@ -95,7 +95,7 @@ services:
       !!merge <<: *backend-variables
     healthcheck:
       test: ['CMD', '/baserow/backend/docker/docker-entrypoint.sh', 'celery-beat-healthcheck']
-    image: baserow/backend:3.0.1@sha256:efa1985f458244146c89367b7645e5025ddac38c85ac7e6e889545b69e8ac65e
+    image: baserow/backend:3.0.2@sha256:428d3949d3a0d1443e0a3ecf8729ef5fa0984fc3b2dd8808b8a0c484b21b2bfd
     networks:
       - local
     restart: always
