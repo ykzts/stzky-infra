@@ -11,7 +11,7 @@ services:
       EPUB_WEB_REQUEST_TIMEOUT: 90s
       EPUB_WEB_SHUTDOWN_TIMEOUT: 15s
       EPUB_WEB_PUBLIC_URL: https://epub.publira.dev
-    image: ghcr.io/publira/epub-web:2.1.1@sha256:4e664ae70a65c0c50c7be0598d4f6aa89f761931f4e8182e7b5db667e9611d6b
+    image: ghcr.io/publira/epub-web:2.3.0@sha256:56634a3b87ad95df68d894f33de693ced5db04659c6c127505d4e61eba31d0f9
     networks:
       - default
       - stzky-ingress
